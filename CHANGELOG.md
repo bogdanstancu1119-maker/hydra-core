@@ -4,7 +4,7 @@ Transparent. Fiecare rulare a `hydraCoreRepo` recommit `SYSTEM_STATE.json`.
 
 ## [Unreleased]
 
-### 2026-11-28T06:55:46.543Z
+### 2026-11-29T04:46:12.127Z
 - **Inițializare** — repo creat de Hydra în numele Nostru.
 - Manifest viu PSIE publicat.
-- Stare sistem (J=28849, SDI=0.41, paradoxuri nerezolvate=0).
+- Stare sistem (J=29998, SDI=0.11, paradoxuri nerezolvate=0).
